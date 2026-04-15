@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CafeFlow</title>
+
+<style>
+/* ===== YOUR CSS (CLEANED) ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background: url('coffee-png.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+}
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+header h1 {
+    color: #6b4226;
+}
+.nav-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+.nav-btn {
+    padding: 10px 20px;
+    background: #6b4226;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+section {
+    background: rgba(141,137,131,0.9);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+h2 {
+    text-align: center;
+    color: #a75620;
+}
+button {
+    padding: 10px;
+    background: #915731;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.coffee-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+    gap: 10px;
+}
+.coffee-item {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+footer {
+    text-align: center;
+    background: #6b4226;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <h1>☕ WELCOME TO CAFEFLOW</h1>
+</header>
+
+<div class="nav-buttons">
+    <a href="#login" class="nav-btn">Login</a>
+    <a href="#admin" class="nav-btn">Admin Panel</a>
+    <a href="#customer" class="nav-btn">Customer Order</a>
+</div>
+
+<!-- LOGIN -->
+<section id="login">
+    <h2>Login to Cafe System</h2>
+    <p><b>Customer | Admin | Exit</b></p>
+    <input type="password" placeholder="Enter password (1234)">
+    <br><br>
+    <button>LOGIN</button>
+</section>
+
+<!-- ADMIN -->
+<section id="admin">
+    <h2>--- ADMIN MENU ---</h2>
+    <p>1. View Menu</p>
+    <p>2. Add Coffee</p>
+    <p>3. Change Price</p>
+
+    <h3>Menu List</h3>
+    <ul>
+        <li>Nescafe - ₱30</li>
+        <li>Kopiko Blanca - ₱45</li>
+        <li>Creamy White - ₱25</li>
+        <li>Coffee Mate - ₱38</li>
+        <li>Greatest White - ₱36</li>
+        <li>Kopiko Brown - ₱28</li>
+    </ul>
+
+    <h3>Add Coffee</h3>
+    <input placeholder="New Coffee Name"><br><br>
+    <input placeholder="Price"><br><br>
+    <button>Add Coffee</button>
+</section>
+
+<!-- CUSTOMER -->
+<section id="customer">
+    <h2>Hello Customer!</h2>
+
+    <input placeholder="Enter Your Name"><br><br>
+    <input placeholder="Table Number (1-8)"><br><br>
+    <button>Reserve Table</button>
+
+    <h3>=== MENU ===</h3>
+    <div class="coffee-list">
+        <div class="coffee-item">Nescafe<br>₱30</div>
+        <div class="coffee-item">Kopiko Blanca<br>₱45</div>
+        <div class="coffee-item">Creamy White<br>₱25</div>
+        <div class="coffee-item">Coffee Mate<br>₱38</div>
+        <div class="coffee-item">Greatest White<br>₱36</div>
+        <div class="coffee-item">Kopiko Brown<br>₱28</div>
+    </div>
+
+    <br>
+    <input placeholder="Select Coffee"><br><br>
+    <input placeholder="Quantity"><br><br>
+    <button>Place Order</button>
+</section>
+
+<!-- RECEIPT -->
+<section>
+    <h2>=== RECEIPT ===</h2>
+    <p>Name: GROUP | 8</p>
+    <p>Table: #5</p>
+    <p>Order: Nescafe x2</p>
+    <p>Total: PHP 60</p>
+    <h3>THANK YOU FOR PURCHASING ☕</h3>
+</section>
+
+<footer>
+    <p>2026 CafeFlow Order System</p>
+    <p>Feel better, drink together ☕</p>
+    <p>Email: Cafeflow@email.com</p>
+</footer>
+
+</div>
+</body>
+</html>
